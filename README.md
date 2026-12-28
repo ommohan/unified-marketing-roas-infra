@@ -19,8 +19,9 @@ docker run --rm -it -p 4566:4566 -p localstack/localstack
 
 LocalStack requires dummy credentials to run AWS CLI terraform commands locally:
 
+```bash
 aws configure set aws_access_key_id "test"
 aws configure set aws_secret_access_key "test"
 aws configure set region "us-east-1"
-
+```
 
