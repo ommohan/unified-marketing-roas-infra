@@ -25,3 +25,13 @@ aws configure set aws_secret_access_key "test"
 aws configure set region "us-east-1"
 ```
 
+
+### 3. Deploy Infrastructure with terraform 
+
+
+Initialize and apply terraform configuration
+
+```bash
+terraform init
+terraform plan -var-file='dev.tfvars'
+terraform apply -var-file='dev.tfvars'
