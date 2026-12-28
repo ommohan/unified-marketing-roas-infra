@@ -14,7 +14,7 @@ Run Localstack via Docker default edge port (`4566`):
 ```bash
 docker run --rm -it -p 4566:4566 -p localstack/localstack
 
-
+```
 ### 2. Configure Dummy aws Credentials
 
 LocalStack requires dummy credentials to run AWS CLI terraform commands locally:
